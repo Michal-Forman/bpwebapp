@@ -1,0 +1,101 @@
+:root {
+  --green: #36A200;
+  --red: #A20000;
+}
+
+body {
+  margin: 0;
+}
+
+
+p {
+  margin: 2px;
+  font-size: 18px;
+  color: black;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+.printer_btn {
+  color: white;
+  border: none;
+  width: 60px;
+  height: 60px;
+  font-size: 36px;
+  cursor: pointer;
+  border-radius: 100%;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.occupied {
+  background-color: black;
+}
+
+.free {
+  background-color: var(--green);
+}
+
+.printer_grid {
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+  place-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+}
+
+.printer_page {
+  position: absolute;
+  top: 0;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 36px;
+}
+
+.full {
+  color: var(--green);
+}
+
+.partial {
+  color: var(--red);
+}
+
+.infoHolder {
+  margin: 36px;
+}
+
+.action_btn {
+  padding: 18px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 18px;
+  border: none;
+  color: white;
+  width: 120px;
+}
+
+.finish_btn {
+  background-color: var(--green);
+}
+
+.fail_btn {
+  background-color: var(--red);
+}
+
+.back_btn {
+  margin-top: 12px;
+  background-color: black;
+  width: 256px !important;
+}
+
+.action_btn_holder {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}

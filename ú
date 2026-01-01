@@ -1,0 +1,24 @@
+import Printerbutton from "./Printerbutton.jsx";
+
+function Printerpage({ onBackClick, printerId, printerOccupied, order, full }) {
+
+    return (
+        <>
+            <div className="printer_page">
+                <Printerbutton occupied={printerOccupied} id={printerId} />
+                <div className="infoHolder">
+                    <p>Order: #{order}</p>
+                    <p>State: <span className={full ? "full" : "partial"}>full</span></p>
+                </div>
+
+                <div>
+                    <button className="finish_btn">Finish</button>
+                    <button className="fail_btn">Fail</button>
+                </div>
+                <button className="back_btn" onClick={onBackClick}>Back</button>
+            </div>
+        </>
+    );
+}
+
+export default Printerpage;
